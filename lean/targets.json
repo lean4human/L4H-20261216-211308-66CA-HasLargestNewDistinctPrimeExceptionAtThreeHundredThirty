@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-211308-66CA-HasLargestNewDistinctPrimeExceptionAtThreeHundredThirty",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "979aee61ce705cca7a966bde34bb2924d3befd67fb2f6deb805737d8d958ded6",
+      "source": {
+        "revision": "9e688eef4d637f480d89243dcbcb3217b0377784",
+        "path": "README.md",
+        "sha256": "5a38379a3a69abb281a158a8de1aa33fec7da46795095edd728de736897ab521",
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Printed p. 428, the sentence proposing 330 as the greatest starting integer with maximum count one.",
+        "prior_credit": "Erdős and Selfridge record 330 as an exception and rule out further exceptions below 2500. They propose the global upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is $330$ the largest positive integer $n$ for which $v_1(n)=1$? This asserts both $v_1(330)=1$ and $n\\le 330$ for every positive $n$ satisfying $v_1(n)=1$.",
+          "title": "Erdős and Selfridge’s conjecture that 330 is the largest single-new-prime exception",
+          "value": "The target checks attainment and the universal upper bound. An exception above 330 would disprove the conjecture."
+        },
+        "zh": {
+          "statement": "$330$ 是否是满足 $v_1(n)=1$ 的最大正整数 $n$？命题要求 $v_1(330)=1$，且对每个满足 $v_1(n)=1$ 的正整数 $n$ 都有 $n\\le 330$。",
+          "title": "埃尔德什与塞尔弗里奇关于新出现素因子数最大值为一的最大起点是 330 的猜想",
+          "value": "命题同时要求达到 330 并给出全局上界。任何大于 330 的例外都可否证猜想。"
+        }
+      }
+    }
+  }
 }
